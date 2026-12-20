@@ -1,6 +1,6 @@
 # Hi, I'm Sk Abu Sayeed 👋
 
-**Machine learning student at Daffodil International University · Part-time IoT Engineer at DMA–DIU Tech Hub · Dhaka, Bangladesh**
+**Machine learning student at Daffodil International University · Dhaka, Bangladesh**
 
 I build machine learning that is **reliable, not just accurate**: deep learning for medical imaging, NLP, and LLM-powered apps.
 I'm looking for **ML / AI engineer internships and entry-level roles** (Dhaka or remote).
